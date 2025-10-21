@@ -1,0 +1,17 @@
+{
+  "name": "flha-drive-uploader",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000"
+  },
+  "dependencies": {
+    "@sparticuz/chromium": "^119.0.0",
+    "googleapis": "^133.0.0",
+    "next": "^14.2.0",
+    "puppeteer-core": "^22.6.5",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}
